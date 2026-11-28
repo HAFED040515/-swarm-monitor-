@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Hoenn|Munna|Route 102|498183": 1793462117,
     "Johto|Skarmory|Route 26|498185": 1793469317,
     "Hoenn|Zorua|Route 101|498185": 1793469317,
     "Kanto|Nincada|Route 25|498185": 1793469634,
@@ -999,6 +998,7 @@
     "Sinnoh|Magmar|Fuego Ironworks|498859": 1795895425,
     "Johto|Totodile|Route 32|498860": 1795897222,
     "Unova|Volcarona|Relic Castle|498860": 1795899638,
-    "Sinnoh|Torterra|Route 212|498861": 1795899917
+    "Sinnoh|Torterra|Route 212|498861": 1795899917,
+    "Kanto|Houndoom|Kindle Road|498861": 1795901723
   }
 }
