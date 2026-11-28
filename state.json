@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Kanto|Cradily|Tanoby Ruins|498183": 1793460916,
     "Johto|Kangaskhan|Dark Cave|498183": 1793461821,
     "Hoenn|Munna|Route 102|498183": 1793462117,
     "Johto|Skarmory|Route 26|498185": 1793469317,
@@ -999,6 +998,7 @@
     "Kanto|Charmeleon|Rock Tunnel|498859": 1795892718,
     "Hoenn|Croagunk|Route 121|498859": 1795895425,
     "Sinnoh|Magmar|Fuego Ironworks|498859": 1795895425,
-    "Johto|Totodile|Route 32|498860": 1795897222
+    "Johto|Totodile|Route 32|498860": 1795897222,
+    "Unova|Volcarona|Relic Castle|498860": 1795899638
   }
 }
