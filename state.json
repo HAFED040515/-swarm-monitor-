@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Johto|Houndoom|Burned Tower|498182": 1793457028,
     "Unova|Raticate|Mistralton Cave|498182": 1793457028,
     "Kanto|Swalot|Route 18|498182": 1793457317,
     "Sinnoh|Monferno|Route 211|498182": 1793457317,
@@ -999,6 +998,7 @@
     "Sinnoh|Infernape|Route 221|498857": 1795887922,
     "Hoenn|Finneon|Route 107|498858": 1795889425,
     "Johto|Lapras|Union Cave|498858": 1795890320,
-    "Unova|Skorupi|Desert Resort|498858": 1795890916
+    "Unova|Skorupi|Desert Resort|498858": 1795890916,
+    "Kanto|Charmeleon|Rock Tunnel|498859": 1795892718
   }
 }
