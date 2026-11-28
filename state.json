@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Johto|Meganium|Route 48|498180": 1793450117,
     "Unova|Cacnea|Route 4|498180": 1793451634,
     "Hoenn|Blaziken|Magma Hideout|498181": 1793453429,
     "Sinnoh|Zangoose|Route 205|498181": 1793453716,
@@ -999,6 +998,7 @@
     "Hoenn|Munna|Route 102|498854": 1795877718,
     "Unova|Minun|Route 6|498854": 1795878040,
     "Sinnoh|Carnivine|Route 225|498856": 1795884025,
-    "Johto|Bayleef|National Park|498857": 1795887624
+    "Johto|Bayleef|National Park|498857": 1795887624,
+    "Sinnoh|Infernape|Route 221|498857": 1795887922
   }
 }
