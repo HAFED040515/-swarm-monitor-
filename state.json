@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Kanto|Cradily|Tanoby Ruins|498180": 1793449221,
     "Johto|Meganium|Route 48|498180": 1793450117,
     "Unova|Cacnea|Route 4|498180": 1793451634,
     "Hoenn|Blaziken|Magma Hideout|498181": 1793453429,
@@ -999,6 +998,7 @@
     "Johto|Lucario|Mt. Silver Cave|498854": 1795876823,
     "Hoenn|Munna|Route 102|498854": 1795877718,
     "Unova|Minun|Route 6|498854": 1795878040,
-    "Sinnoh|Carnivine|Route 225|498856": 1795884025
+    "Sinnoh|Carnivine|Route 225|498856": 1795884025,
+    "Johto|Bayleef|National Park|498857": 1795887624
   }
 }
