@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Johto|Kangaskhan|Dark Cave|498183": 1793461821,
     "Hoenn|Munna|Route 102|498183": 1793462117,
     "Johto|Skarmory|Route 26|498185": 1793469317,
     "Hoenn|Zorua|Route 101|498185": 1793469317,
@@ -999,6 +998,7 @@
     "Hoenn|Croagunk|Route 121|498859": 1795895425,
     "Sinnoh|Magmar|Fuego Ironworks|498859": 1795895425,
     "Johto|Totodile|Route 32|498860": 1795897222,
-    "Unova|Volcarona|Relic Castle|498860": 1795899638
+    "Unova|Volcarona|Relic Castle|498860": 1795899638,
+    "Sinnoh|Torterra|Route 212|498861": 1795899917
   }
 }
