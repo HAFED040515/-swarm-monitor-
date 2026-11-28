@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Hoenn|Zorua|Route 101|498185": 1793469317,
     "Kanto|Nincada|Route 25|498185": 1793469634,
     "Sinnoh|Kangaskhan|Wayward Cave|498186": 1793469918,
     "Unova|Aipom|Cold Storage|498186": 1793472320,
@@ -999,6 +998,7 @@
     "Unova|Volcarona|Relic Castle|498860": 1795899638,
     "Sinnoh|Torterra|Route 212|498861": 1795899917,
     "Kanto|Houndoom|Kindle Road|498861": 1795901723,
-    "Hoenn|Linoone|Route 118|498862": 1795905927
+    "Hoenn|Linoone|Route 118|498862": 1795905927,
+    "Sinnoh|Shuckle|Route 219|498863": 1795908630
   }
 }
