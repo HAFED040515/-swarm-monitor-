@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Johto|Aipom|Route 29|498188": 1793478316,
     "Hoenn|Qwilfish|Route 125|498188": 1793479822,
     "Kanto|Illumise|Water Path|498188": 1793480434,
     "Kanto|Arcanine|Route 8|498189": 1793481916,
@@ -999,6 +998,7 @@
     "Kanto|Kabutops|Tanoby Ruins|498864": 1795913717,
     "Unova|Porygon2|P2 Laboratory|498865": 1795916423,
     "Sinnoh|Infernape|Route 221|498865": 1795917316,
-    "Johto|Totodile|Route 32|498866": 1795920023
+    "Johto|Totodile|Route 32|498866": 1795920023,
+    "Hoenn|Minun|Route 103|498866": 1795921827
   }
 }
