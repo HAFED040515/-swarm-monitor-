@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Sinnoh|Kangaskhan|Wayward Cave|498186": 1793469918,
     "Unova|Aipom|Cold Storage|498186": 1793472320,
     "Johto|Feraligatr|Tohjo Falls|498186": 1793473235,
     "Sinnoh|Scyther|Route 210|498187": 1793476833,
@@ -999,6 +998,7 @@
     "Kanto|Houndoom|Kindle Road|498861": 1795901723,
     "Hoenn|Linoone|Route 118|498862": 1795905927,
     "Sinnoh|Shuckle|Route 219|498863": 1795908630,
-    "Johto|Pineco|Route 36|498863": 1795909225
+    "Johto|Pineco|Route 36|498863": 1795909225,
+    "Kanto|Kabutops|Tanoby Ruins|498864": 1795913717
   }
 }
