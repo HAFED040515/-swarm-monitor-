@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Johto|Aipom|Route 29|498189": 1793483422,
     "Hoenn|Chatot|Route 115|498190": 1793484330,
     "Sinnoh|Chansey|Trophy Garden|498191": 1793488821,
     "Johto|Nincada|Route 46|498191": 1793489716,
@@ -999,6 +998,7 @@
     "Hoenn|Minun|Route 103|498866": 1795921827,
     "Johto|Feebas|Lake Of Rage|498884": 1795985947,
     "Sinnoh|Chimchar|Route 211|498884": 1795985947,
-    "Hoenn|Salamence|Meteor Falls|498890": 1796005647
+    "Hoenn|Salamence|Meteor Falls|498890": 1796005647,
+    "Hoenn|Sceptile|Route 119|498899": 1796040009
   }
 }
