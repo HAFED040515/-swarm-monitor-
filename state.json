@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Sinnoh|Chansey|Trophy Garden|498191": 1793488821,
     "Johto|Nincada|Route 46|498191": 1793489716,
     "Unova|Swalot|Route 9|498192": 1793492715,
     "Kanto|Volbeat|Memorial Pillar|498192": 1793494835,
@@ -999,6 +998,7 @@
     "Sinnoh|Chimchar|Route 211|498884": 1795985947,
     "Hoenn|Salamence|Meteor Falls|498890": 1796005647,
     "Hoenn|Sceptile|Route 119|498899": 1796040009,
-    "Hoenn|Minun|Route 117|498950": 1796222101
+    "Hoenn|Minun|Route 117|498950": 1796222101,
+    "Unova|Crobat|Celestial Tower|498976": 1796316487
   }
 }
