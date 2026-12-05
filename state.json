@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Hoenn|Qwilfish|Route 125|498192": 1793494835,
     "Johto|Luvdisc|Route 47|498193": 1793496638,
     "Sinnoh|Chatot|Route 218|498194": 1793498726,
     "Unova|Aipom|Cold Storage|498194": 1793499321,
@@ -999,6 +998,7 @@
     "Unova|Crobat|Celestial Tower|498976": 1796316487,
     "Hoenn|Corsola|Route 126|498991": 1796374904,
     "Johto|Ariados|Ilex Forest|499015": 1796456826,
-    "Sinnoh|Lucario|Iron Island|499015": 1796456826
+    "Sinnoh|Lucario|Iron Island|499015": 1796456826,
+    "Hoenn|Torchic|Route 112|499024": 1796488595
   }
 }
