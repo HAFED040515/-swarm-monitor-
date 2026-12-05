@@ -1,7 +1,5 @@
 {
   "notified": {
-    "Unova|Swalot|Route 9|498192": 1793492715,
-    "Kanto|Volbeat|Memorial Pillar|498192": 1793494835,
     "Hoenn|Qwilfish|Route 125|498192": 1793494835,
     "Johto|Luvdisc|Route 47|498193": 1793496638,
     "Sinnoh|Chatot|Route 218|498194": 1793498726,
@@ -999,6 +997,8 @@
     "Hoenn|Sceptile|Route 119|498899": 1796040009,
     "Hoenn|Minun|Route 117|498950": 1796222101,
     "Unova|Crobat|Celestial Tower|498976": 1796316487,
-    "Hoenn|Corsola|Route 126|498991": 1796374904
+    "Hoenn|Corsola|Route 126|498991": 1796374904,
+    "Johto|Ariados|Ilex Forest|499015": 1796456826,
+    "Sinnoh|Lucario|Iron Island|499015": 1796456826
   }
 }
