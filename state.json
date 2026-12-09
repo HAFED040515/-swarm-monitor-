@@ -1,7 +1,5 @@
 {
   "notified": {
-    "Johto|Chikorita|Route 31|498194": 1793499621,
-    "Kanto|Heracross|Route 16|498194": 1793500821,
     "Hoenn|Sudowoodo|Battle Frontier|498194": 1793501130,
     "Hoenn|Shelgon|Meteor Falls|498195": 1793504117,
     "Johto|Miltank|Route 48|498196": 1793508021,
@@ -999,6 +997,8 @@
     "Hoenn|Torchic|Route 112|499024": 1796488595,
     "Hoenn|Pinsir|Route 123|499030": 1796510901,
     "Johto|Chimecho|Bellchime Trail|499052": 1796590091,
-    "Sinnoh|Chatot|Route 218|499080": 1796690218
+    "Sinnoh|Chatot|Route 218|499080": 1796690218,
+    "Kanto|Lumineon|Route 12|499110": 1796799088,
+    "Hoenn|Blissey|Artisan Cave|499110": 1796799088
   }
 }
