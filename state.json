@@ -1,7 +1,5 @@
 {
   "notified": {
-    "Johto|Miltank|Route 48|498196": 1793508021,
-    "Sinnoh|Electabuzz|Route 222|498201": 1793527824,
     "Kanto|Golbat|Mt. Moon|498207": 1793549721,
     "Hoenn|Mightyena|Route 103|498212": 1793566518,
     "Kanto|Dragonite|Outcast Island|498216": 1793580321,
@@ -999,6 +997,8 @@
     "Kanto|Lumineon|Route 12|499110": 1796799088,
     "Hoenn|Blissey|Artisan Cave|499110": 1796799088,
     "Kanto|Charmander|Route 3|499125": 1796852951,
-    "Kanto|Chatot|Treasure Beach|499154": 1796958254
+    "Kanto|Chatot|Treasure Beach|499154": 1796958254,
+    "Hoenn|Mudkip|Route 104|499186": 1797070197,
+    "Unova|Jynx|Route 8|499185": 1797070197
   }
 }
