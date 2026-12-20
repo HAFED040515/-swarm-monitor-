@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Unova|Weavile|Giant Chasm|498242": 1793673029,
     "Johto|Kingler|Route 40|498247": 1793692838,
     "Johto|Arbok|Route 33|498256": 1793722823,
     "Sinnoh|Skuntank|Route 212|498259": 1793736331,
@@ -999,6 +998,7 @@
     "Hoenn|Linoone|Route 118|499263": 1797353912,
     "Hoenn|Blissey|Artisan Cave|499290": 1797445625,
     "Kanto|Pidgeot|Route 13|499309": 1797514065,
-    "Sinnoh|Noctowl|Route 210|499332": 1797601566
+    "Sinnoh|Noctowl|Route 210|499332": 1797601566,
+    "Unova|Lickitung|Route 2|499369": 1797731258
   }
 }
