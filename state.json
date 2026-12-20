@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Johto|Arbok|Route 33|498256": 1793722823,
     "Sinnoh|Skuntank|Route 212|498259": 1793736331,
     "Unova|Ditto|Route 9|498266": 1793758821,
     "Unova|Ditto|Chargestone Cave|498274": 1793789442,
@@ -999,6 +998,7 @@
     "Kanto|Pidgeot|Route 13|499309": 1797514065,
     "Sinnoh|Noctowl|Route 210|499332": 1797601566,
     "Unova|Lickitung|Route 2|499369": 1797731258,
-    "Sinnoh|Blissey|Floaroma Meadow|499374": 1797750466
+    "Sinnoh|Blissey|Floaroma Meadow|499374": 1797750466,
+    "Johto|Espeon|Ruins of Alph|499380": 1797772358
   }
 }
