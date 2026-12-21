@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Unova|Ditto|Chargestone Cave|498274": 1793789442,
     "Kanto|Persian|Six Island|498279": 1793805637,
     "Hoenn|Salamence|Meteor Falls|498283": 1793821522,
     "Johto|Miltank|Route 39|498291": 1793851516,
@@ -999,6 +998,7 @@
     "Sinnoh|Blissey|Floaroma Meadow|499374": 1797750466,
     "Johto|Espeon|Ruins of Alph|499380": 1797772358,
     "Unova|Minccino|Cold Storage|499387": 1797799519,
-    "Johto|Kangaskhan|Dark Cave|499391": 1797810760
+    "Johto|Kangaskhan|Dark Cave|499391": 1797810760,
+    "Kanto|Heracross|Route 16|499401": 1797846163
   }
 }
