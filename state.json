@@ -1,7 +1,5 @@
 {
   "notified": {
-    "Hoenn|Salamence|Meteor Falls|498283": 1793821522,
-    "Johto|Miltank|Route 39|498291": 1793851516,
     "Sinnoh|Psyduck|Route 208|498297": 1793870717,
     "Hoenn|Ditto|New Mauville|498300": 1793882421,
     "Kanto|Tentacruel|Five Island|498307": 1793909422,
@@ -999,6 +997,8 @@
     "Unova|Minccino|Cold Storage|499387": 1797799519,
     "Johto|Kangaskhan|Dark Cave|499391": 1797810760,
     "Kanto|Heracross|Route 16|499401": 1797846163,
-    "Hoenn|Minun|Route 103|499411": 1797881252
+    "Hoenn|Minun|Route 103|499411": 1797881252,
+    "Hoenn|Drifloon|Route 105|499431": 1797953357,
+    "Unova|Octillery|Route 13|499431": 1797953357
   }
 }
