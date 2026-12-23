@@ -1,7 +1,5 @@
 {
   "notified": {
-    "Sinnoh|Psyduck|Route 208|498297": 1793870717,
-    "Hoenn|Ditto|New Mauville|498300": 1793882421,
     "Kanto|Tentacruel|Five Island|498307": 1793909422,
     "Kanto|Lapras|Icefall Cave|498314": 1793934920,
     "Johto|Quagsire|Cliff Edge Gate|498321": 1793957428,
@@ -999,6 +997,8 @@
     "Kanto|Heracross|Route 16|499401": 1797846163,
     "Hoenn|Minun|Route 103|499411": 1797881252,
     "Hoenn|Drifloon|Route 105|499431": 1797953357,
-    "Unova|Octillery|Route 13|499431": 1797953357
+    "Unova|Octillery|Route 13|499431": 1797953357,
+    "Johto|Sharpedo|Route 41|499454": 1798036809,
+    "Unova|Seviper|Route 1|499454": 1798036809
   }
 }
